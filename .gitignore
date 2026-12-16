@@ -31,3 +31,6 @@ node_modules/
 
 # Logs
 *.log
+
+# Signature Android (secrets)
+keystore.properties
