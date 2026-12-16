@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Montre Musique</string>
+
+    <!-- A RENSEIGNER : voir LISEZMOI, etape 4 -->
+    <string name="huawei_app_id" translatable="false">APP_ID_A_REMPLACER</string>
+    <string name="montre_paquet" translatable="false">fr.proip.telecommande</string>
+    <string name="montre_empreinte" translatable="false">EMPREINTE_MONTRE_A_REMPLACER</string>
+</resources>

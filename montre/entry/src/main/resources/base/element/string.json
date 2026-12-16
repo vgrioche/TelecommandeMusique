@@ -1,0 +1,4 @@
+{ "string": [
+  { "name": "app_name", "value": "Télécommande" },
+  { "name": "app_desc", "value": "Commande la musique du téléphone" }
+] }

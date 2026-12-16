@@ -1,0 +1,73 @@
+.page {
+    width: 466px;
+    height: 466px;
+    background-color: #000000;
+}
+
+.colonne {
+    width: 466px;
+    height: 466px;
+    flex-direction: column;
+    align-items: center;
+    background-color: #000000;
+}
+
+.titre {
+    width: 290px;
+    height: 44px;
+    margin-top: 54px;
+    font-size: 30px;
+    color: #ffffff;
+    text-align: center;
+    text-overflow: ellipsis;
+}
+
+.artiste {
+    width: 330px;
+    height: 44px;
+    font-size: 30px;
+    color: #9a9aa2;
+    text-align: center;
+    text-overflow: ellipsis;
+}
+
+.boutons {
+    width: 400px;
+    height: 140px;
+    margin-top: 12px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.petit {
+    width: 104px;
+    height: 104px;
+}
+
+.grand {
+    width: 136px;
+    height: 136px;
+}
+
+.volume {
+    width: 160px;
+    height: 120px;
+    margin-top: 10px;
+    color: #6a6a72;
+    font-size: 30px;
+    selected-color: #ffffff;
+    selected-font-size: 38px;
+}
+
+.anneau {
+    width: 466px;
+    height: 466px;
+    center-x: 233px;
+    center-y: 233px;
+    radius: 224px;
+    start-angle: 220;
+    total-angle: 280;
+    stroke-width: 10px;
+    color: #a238ff;
+    background-color: #2a2a30;
+}

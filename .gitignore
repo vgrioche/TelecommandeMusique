@@ -1,0 +1,33 @@
+# Système / éditeurs
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+*.iml
+
+# Android / Gradle (telephone)
+.gradle/
+build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# HarmonyOS / DevEco (montre)
+.hvigor/
+oh_modules/
+node_modules/
+.preview/
+*.hap
+*.app
+.clang-format
+.clang-tidy
+
+# Logs
+*.log

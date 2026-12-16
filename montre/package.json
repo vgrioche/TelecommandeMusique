@@ -1,0 +1,13 @@
+{
+  "name": "telecommande",
+  "version": "1.0.0",
+  "ohos": { "org": "huawei", "buildTool": "hvigor", "directoryLevel": "project" },
+  "description": "Telecommande musique",
+  "repository": {},
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@ohos/hypium": "1.0.6",
+    "@ohos/hvigor": "2.4.2",
+    "@ohos/hvigor-ohos-plugin": "2.4.2"
+  }
+}

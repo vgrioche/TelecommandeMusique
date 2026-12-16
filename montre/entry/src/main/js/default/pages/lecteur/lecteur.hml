@@ -1,0 +1,15 @@
+<stack class="page" onswipe="balayer">
+    <div class="colonne">
+        <text class="titre">{{ titre }}</text>
+        <text class="artiste">{{ artiste }}</text>
+        <div class="boutons">
+            <image class="petit" src="/common/precedent.png" onclick="precedent"></image>
+            <image if="{{ lecture }}" class="grand" src="/common/pause.png" onclick="basculer"></image>
+            <image if="{{ !lecture }}" class="grand" src="/common/lecture.png" onclick="basculer"></image>
+            <image class="petit" src="/common/suivant.png" onclick="suivant"></image>
+        </div>
+        <picker-view if="{{ pret }}" ref="molette" class="volume" type="text" range="{{ crans }}"
+                     selected="{{ choix }}" onchange="tourner"></picker-view>
+    </div>
+    <progress class="anneau" type="arc" percent="{{ pourcent }}"></progress>
+</stack>
